@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Todo App - Swiss Design",
-  description: "A minimalist todo application built with Swiss design principles",
+  title: "FinAI | Finance Dashboard",
+  description: "A minimalist finance dashboard",
 };
 
 export default function RootLayout({

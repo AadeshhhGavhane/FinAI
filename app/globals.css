@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  /* Swiss Design Color Palette - Light Mode */
+  /* Color Palette - Light Mode */
   --background: #ffffff;
   --foreground: #1a1a1a;
   --primary: #3b82f6;
@@ -86,21 +86,21 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Swiss Design Typography */
+/* Typography */
 h1, h2, h3, h4, h5, h6 {
   font-weight: 500;
   line-height: 1.2;
   letter-spacing: -0.025em;
 }
 
-/* Swiss Design Form Elements */
+/* Form Elements */
 input, textarea, button {
   font-family: inherit;
   font-size: inherit;
   line-height: inherit;
 }
 
-/* Swiss Design Focus States */
+/* Focus States */
 *:focus {
   outline: none;
 }
@@ -122,7 +122,7 @@ select:focus-visible {
   outline-offset: 2px;
 }
 
-/* Swiss Design Transitions */
+/* Transitions */
 * {
   transition: all 0.2s ease-in-out;
 }

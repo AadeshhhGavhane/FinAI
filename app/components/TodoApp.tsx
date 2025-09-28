@@ -19,9 +19,6 @@ export default function TodoApp() {
           <h1 className="text-3xl sm:text-4xl font-light text-gray-900 dark:text-gray-100 mb-2 tracking-tight">
             Todo
           </h1>
-          <p className="text-gray-500 dark:text-gray-400 text-sm font-normal">
-            Simple task management with Swiss design principles
-          </p>
         </div>
 
         {/* Main Content */}
@@ -61,13 +58,6 @@ export default function TodoApp() {
             </div>
           </div>
         )}
-
-        {/* Design Credits */}
-        <div className="mt-12 text-center">
-          <p className="text-xs text-gray-400 dark:text-gray-500 font-mono">
-            Designed with Swiss Design principles
-          </p>
-        </div>
       </div>
     </div>
   );
