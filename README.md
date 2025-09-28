@@ -1,6 +1,23 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Features
+
+- **AI-Powered Category Suggestions**: Automatically suggests categories for transactions using Groq's llama-4-scout-17b-16e-instruct model
+- **Smart Category Creation**: Creates new categories when AI suggests them
+- **Real-time Suggestions**: Debounced AI suggestions as you type transaction details
+- **Finance Management**: Track income and expenses with categorized transactions
+
 ## Getting Started
+
+### Prerequisites
+
+1. Get a Groq API key from [https://console.groq.com/keys](https://console.groq.com/keys)
+2. Create a `.env.local` file in the root directory with:
+   ```
+   GROQ_API_KEY=your_groq_api_key_here
+   ```
+
+### Running the Development Server
 
 First, run the development server:
 
